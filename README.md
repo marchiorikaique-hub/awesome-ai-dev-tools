@@ -4,6 +4,10 @@ Catálogo público de ferramentas para desenvolvimento com inteligência artific
 
 > **Créditos:** os projetos listados pertencem aos seus respectivos autores e mantenedores. Esta lista é uma curadoria independente e não reivindica autoria sobre eles. **Um repositório público não implica autorização para redistribuir seu código.** Consulte a licença e os avisos de cada projeto antes de fazer fork, modificar ou copiar arquivos.
 
+## Comece por aqui
+
+Quer usar agente de código sem perder a regra de negócio? O [kit-agentes-ia](https://github.com/marchiorikaique-hub/kit-agentes-ia) traz modelo de `AGENTS.md`, `CLAUDE.md`, skill e portão de qualidade prontos pra copiar.
+
 ## Agentes, skills e desenvolvimento com IA
 
 | Projeto | Autor / mantenedor | Para que serve |

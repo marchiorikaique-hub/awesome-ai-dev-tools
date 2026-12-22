@@ -43,6 +43,7 @@ Quer usar agente de código sem perder a regra de negócio? O [kit-agentes-ia](h
 | Projeto | Autor / mantenedor | Para que serve |
 | --- | --- | --- |
 | [Floci](https://github.com/floci-io/floci) | [floci-io](https://github.com/floci-io) | Emulação local de serviços AWS para desenvolvimento e testes. |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | [ai-dashboad](https://github.com/ai-dashboad) | Gateway de API de IA auto-hospedado, escrito em Go (Kratos) e React, licença MIT. Compatível com OpenAI e Anthropic, com conversão entre protocolos, pool de chaves upstream e failover automático, limites RPM/TPM e cobrança pré-paga por uso. |
 
 ## Ferramentas web (não são repositórios importados)
 
